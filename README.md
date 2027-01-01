@@ -1,4 +1,1 @@
-- Hello there! 👋
-- College student 🏫
-- I like to code software 💻 and make art 🎨
-- My projects and repositories can be seen below! ≽^•⩊•^≼
+
